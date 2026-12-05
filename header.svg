@@ -1,0 +1,54 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 220" width="100%" height="220">
+  <defs>
+    <linearGradient id="bgGrad" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#8b5a0b"/>
+      <stop offset="50%" stop-color="#7c3d2d"/>
+      <stop offset="100%" stop-color="#691f4d"/>
+    </linearGradient>
+    <linearGradient id="waveGrad1" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#4e3308" stop-opacity="0.55"/>
+      <stop offset="100%" stop-color="#3e122e" stop-opacity="0.55"/>
+    </linearGradient>
+    <linearGradient id="waveGrad2" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#2c1c05" stop-opacity="0.45"/>
+      <stop offset="100%" stop-color="#260b1c" stop-opacity="0.45"/>
+    </linearGradient>
+    <clipPath id="roundedClip">
+      <rect width="1200" height="220" rx="12" ry="12"/>
+    </clipPath>
+  </defs>
+
+  <g clip-path="url(#roundedClip)">
+    <!-- Base gradient background with waving bottom edge -->
+    <path d="M0,0 L1200,0 L1200,175 Q900,135 600,175 T0,175 Z" fill="url(#bgGrad)"/>
+
+    <!-- Subtle layered translucent waves -->
+    <path d="M0,180 Q300,145 600,175 T1200,165 L1200,205 Q900,185 600,200 T0,195 Z" fill="url(#waveGrad1)"/>
+    <path d="M0,192 Q350,168 700,192 T1200,182 L1200,215 Q850,205 500,215 T0,208 Z" fill="url(#waveGrad2)"/>
+
+    <!-- Main Name -->
+    <text
+      x="600"
+      y="98"
+      text-anchor="middle"
+      fill="#ffffff"
+      font-family="'Segoe UI', -apple-system, BlinkMacSystemFont, Roboto, Helvetica, Arial, sans-serif"
+      font-size="62"
+      font-weight="800"
+      letter-spacing="1"
+    >Luy Virak</text>
+
+    <!-- Subtitle -->
+    <text
+      x="600"
+      y="142"
+      text-anchor="middle"
+      fill="#f3f4f6"
+      font-family="'Segoe UI', -apple-system, BlinkMacSystemFont, Roboto, Helvetica, Arial, sans-serif"
+      font-size="22"
+      font-weight="600"
+      letter-spacing="0.4"
+    >Fullstack Developer | AI Explorer | SE Student @ CADT</text>
+  </g>
+</svg>
