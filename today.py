@@ -10,8 +10,14 @@ import hashlib
 # Account permissions: read:Followers, read:Starring, read:Watching
 # Repository permissions: read:Commit statuses, read:Contents, read:Issues, read:Metadata, read:Pull Requests
 # Issues and pull requests permissions not needed at the moment, but may be used in the future
-HEADERS = {'authorization': 'Bearer ' + os.environ['ACCESS_TOKEN'].strip()}
-USER_NAME = os.environ['USER_NAME'].strip() # 'luy-virak'
+_TOKEN = os.environ.get('ACCESS_TOKEN', '').strip()
+if not _TOKEN:
+    raise RuntimeError(
+        "ACCESS_TOKEN is empty! Add it under GitHub Repo Settings -> "
+        "Secrets and variables -> Actions -> Repository secrets (exact name: ACCESS_TOKEN)."
+    )
+HEADERS = {'authorization': 'Bearer ' + _TOKEN}
+USER_NAME = os.environ.get('USER_NAME', 'luy-virak').strip() or 'luy-virak'
 QUERY_COUNT = {'user_getter': 0, 'follower_getter': 0, 'graph_repos_stars': 0, 'recursive_loc': 0, 'graph_commits': 0, 'loc_query': 0}
 
 
